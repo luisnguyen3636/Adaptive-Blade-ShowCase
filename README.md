@@ -50,7 +50,7 @@ Vị trí dưới đây trình bày khả năng thực thi của Adaptive-Blade 
 
 Dự án này được phát triển cho mục đích khảo sát và tuyển dụng chuyên môn. Quý nhà tuyển dụng hoặc chuyên gia bảo mật quan tâm đến kiến trúc chi tiết và mã nguồn có thể liên hệ:
 
-- Email: khoa36015@gmail.com
+- Email: 
 - Lĩnh vực: Red Team Operations, Malware Development, Evasion Techniques.
 
 Kết luận: Adaptive-Blade không chỉ là một công cụ C2, mà là một minh chứng cho việc vận dụng các kỹ thuật Low-level để vượt qua các rào cản bảo mật hiện đại nhất hiện nay.
